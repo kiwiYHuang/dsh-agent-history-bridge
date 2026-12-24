@@ -1,0 +1,4 @@
+- insert:
+    - id: agent-history-bridge
+      name: '@local/dsh-agent-history-bridge'
+      config: {}

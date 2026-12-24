@@ -1,0 +1,19 @@
+# Local and generated package artifacts
+*.tgz
+/task_plan.md
+/progress.md
+/findings.md
+/npm-debug.log*
+
+# Environment files and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
